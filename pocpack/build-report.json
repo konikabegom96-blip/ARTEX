@@ -1,0 +1,18 @@
+{
+  "source": "pocs",
+  "output": "pocs.json",
+  "documents_seen": 132,
+  "entries": 132,
+  "skipped": {},
+  "categories": {
+    "access-control": 29,
+    "disclosure": 14,
+    "file-access": 1,
+    "infra": 6,
+    "rce": 55,
+    "sqli": 6,
+    "ssrf": 5,
+    "web": 10,
+    "xss": 6
+  }
+}
